@@ -128,6 +128,6 @@ hash against the released workbook, or state in the configuration that
 
 After the Zenodo archive is created, add the DOI badge and replace the DOI below.
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24763529.svg)](https://doi.org/10.5281/zenodo.24763529)
 
 Rajaram, K., Manohar, K., Hosein, P., and Addison, L. (2026). Evidence Absence Is Not Refutation: reproducibility package (version cjos-evidence-absence-v1) [Data set and software]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
