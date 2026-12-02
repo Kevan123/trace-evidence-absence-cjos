@@ -1,0 +1,7 @@
+Condition,Label,PUBLISH,Wilson,Without_LC,Drop_L,Drop_C,Support_only_E
+regional_corpus,supported,33/36,78.2-97.1,35,27,34,35
+regional_corpus,refuted,21/36,42.2-72.9,2,7,19,3
+source_ablation,supported,8/36,11.7-38.1,3,2,3,3
+source_ablation,refuted,9/36,13.8-41.1,0,1,3,0
+oracle_passage,supported,27/36,58.9-86.2,23,19,32,33
+oracle_passage,refuted,12/36,20.2-49.7,0,3,5,4

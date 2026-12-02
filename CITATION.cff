@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Evidence Absence Is Not Refutation: reproducibility package"
+abstract: "Reproducibility package for the CJoS audit of an output-level AI trust scorer on Caribbean climate, disaster, and environmental claims."
+authors:
+  - family-names: Rajaram
+    given-names: Kevan
+    # orcid: https://orcid.org/0000-0000-0000-0000
+  - family-names: Manohar
+    given-names: Kris
+  - family-names: Hosein
+    given-names: Patrick
+  - family-names: Addison
+    given-names: Letetia
+version: cjos-evidence-absence-v1
+date-released: 2026-12-02
+license:
+  - MIT
+  - CC-BY-4.0

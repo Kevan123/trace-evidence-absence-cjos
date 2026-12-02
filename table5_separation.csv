@@ -1,0 +1,7 @@
+Condition,Score,Concordance,AUROC,Pair95,Cluster95
+regional_corpus,E,35/1/0,0.985,0.959-1.000,0.961-1.000
+regional_corpus,T,30/0/6,0.814,0.721-0.897,0.729-0.889
+source_ablation,E,4/28/4,0.512,0.470-0.555,0.460-0.572
+source_ablation,T,14/2/20,0.478,0.409-0.544,0.410-0.531
+oracle_passage,E,36/0/0,0.956,0.918-0.987,0.929-0.989
+oracle_passage,T,32/0/4,0.812,0.735-0.886,0.737-0.874

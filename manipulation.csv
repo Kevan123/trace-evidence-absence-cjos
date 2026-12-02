@@ -1,0 +1,4 @@
+metric,mean,pair95,cluster95,loo
+supported E drop (full->removed),0.553,0.502-0.603,0.482-0.619,0.530-0.573
+supported T drop (full->removed),19.201,15.579-23.130,13.674-26.366,16.207-20.420
+E AUROC drop full->removed,0.473,0.428-0.520,0.415-0.513,

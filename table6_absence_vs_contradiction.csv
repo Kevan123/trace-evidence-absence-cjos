@@ -1,0 +1,9 @@
+Comparison,Score,Concordance,AUROC,Mean_diff
+Refuted full,E,3/1/32,0.161,-0.169
+Refuted supplied,E,14/4/18,0.417,-0.037
+Refuted full,T,4/0/32,0.184,-9.919
+Refuted supplied,T,14/1/21,0.392,-3.685
+Refuted full (no C032),E,2/1/32,0.133,-0.183
+Refuted full (no C032),T,4/0/31,0.185,-10.001
+Refuted full (valid subset),E,0/1/32,0.088,-0.206
+Refuted full (valid subset),T,2/0/31,0.156,-10.954

@@ -1,0 +1,7 @@
+Condition,Label,E,Support,Lexical,Zero_support,T
+regional_corpus,supported,0.784,0.95,0.687,0/36,81.16
+regional_corpus,refuted,0.4,0.075,0.625,31/36,71.88
+source_ablation,supported,0.231,0.1,0.413,27/30,61.96
+source_ablation,refuted,0.207,0.0,0.428,29/29,62.31
+oracle_passage,supported,0.609,0.794,0.486,1/36,76.53
+oracle_passage,refuted,0.269,0.058,0.409,32/36,65.64
