@@ -125,8 +125,7 @@ hash against the released workbook, or state in the configuration that
 - The underlying source documents (national climate submissions, census, agency and intergovernmental reports) are public records owned by their issuing institutions and are not relicensed here. This package releases the constructed claim set, the scores, the human review and adjudication records, and the code.
 
 ## Citation
-
-After the Zenodo archive is created, add the DOI badge and replace the DOI below.
+The Zenodo badge below:
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24763529.svg)](https://doi.org/10.5281/zenodo.24763529)
 
